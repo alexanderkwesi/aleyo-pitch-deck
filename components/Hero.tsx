@@ -16,7 +16,7 @@ export default function Hero() {
       </motion.p>
       <motion.div {...up(3)} className="mt-10 flex flex-wrap justify-center gap-3">
         <a href="#waitlist" className="btn-gold">Request Demo →</a>
-        <a href="/components/Aleyo-Pitch-Deck.pptx" download className="btn-ghost">↓ Download Pitch Deck</a>
+        <a href="/components/Aleyo-Pitch-Deck.pptx" download ="Aleyo-Pitch-Deck.pptx" className="btn-ghost">↓ Download Pitch Deck</a>
       </motion.div>
 
       <motion.div {...up(5)} className="mx-auto mt-20 max-w-3xl rounded-3xl border border-slate-200 bg-white/80 p-3 text-left shadow-2xl shadow-amber-200/40 backdrop-blur">
